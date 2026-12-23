@@ -6,4 +6,3 @@ resources:
 - gateway
 - external-secrets
 - postgres
-- redpanda
