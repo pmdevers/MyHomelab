@@ -16,3 +16,4 @@ resources:
 - cloudnative-pg
 - postgres
 - redis
+- redpanda-operator

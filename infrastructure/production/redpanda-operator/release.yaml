@@ -1,0 +1,32 @@
+apiVersion: helm.toolkit.fluxcd.io/v2
+kind: HelmRelease
+metadata:
+  name: redpanda-operator
+  namespace: flux-system
+spec:
+  interval: 48h
+  releaseName: redpanda-operator
+  targetNamespace: redpanda
+  dependsOn:
+    - name: cert-manager
+      namespace: flux-system
+  chart:
+    spec:
+      chart: operator
+      sourceRef:
+        kind: HelmRepository
+        name: redpanda
+        namespace: flux-system
+      version: "26.3.4"
+  install:
+    createNamespace: true
+    crds: CreateReplace
+    remediation:
+      retries: 3
+  upgrade:
+    crds: CreateReplace
+    remediation:
+      retries: 3
+  values:
+    crds:
+      enabled: true
