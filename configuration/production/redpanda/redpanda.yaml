@@ -1,0 +1,32 @@
+apiVersion: cluster.redpanda.com/v1alpha2
+kind: Redpanda
+metadata:
+  name: redpanda
+spec:
+  clusterSpec:
+    statefulset:
+      replicas: 1
+    tls:
+      enabled: false
+    auth:
+      sasl:
+        enabled: false
+    console:
+      enabled: false
+    listeners:
+      kafka:
+        port: 9092
+        authenticationMethod: none
+        tls:
+          enabled: false
+    storage:
+      persistentVolume:
+        enabled: true
+        size: 20Gi
+        storageClass: nfs-client
+    resources:
+      cpu:
+        cores: 1
+      memory:
+        container:
+          max: 2Gi
