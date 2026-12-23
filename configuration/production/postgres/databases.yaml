@@ -1,0 +1,32 @@
+apiVersion: postgresql.cnpg.io/v1
+kind: Database
+metadata:
+  name: appdb
+  namespace: postgres
+spec:
+  cluster:
+    name: postgres
+  name: appdb
+  owner: async-hypotheek
+---
+apiVersion: postgresql.cnpg.io/v1
+kind: Database
+metadata:
+  name: securitydb
+  namespace: postgres
+spec:
+  cluster:
+    name: postgres
+  name: securitydb
+  owner: async-hypotheek
+---
+apiVersion: postgresql.cnpg.io/v1
+kind: Database
+metadata:
+  name: adviseurdb
+  namespace: postgres
+spec:
+  cluster:
+    name: postgres
+  name: adviseurdb
+  owner: async-hypotheek

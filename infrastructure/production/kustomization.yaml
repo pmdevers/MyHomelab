@@ -13,5 +13,6 @@ resources:
 - intel-gpu
 - metrics-server
 - s3-csi-driver
+- cloudnative-pg
 - postgres
 - redis

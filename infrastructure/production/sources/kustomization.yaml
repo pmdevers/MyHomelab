@@ -13,3 +13,4 @@ resources:
   - rocm.yaml
   - bitnami.yaml
 
+  - cloudnative-pg.yaml

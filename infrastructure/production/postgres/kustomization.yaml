@@ -4,4 +4,3 @@ namespace: postgres
 resources:
   - namespace.yaml
   - externalsecret.yaml
-  - release.yaml
