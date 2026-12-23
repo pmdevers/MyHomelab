@@ -1,0 +1,36 @@
+apiVersion: kustomize.toolkit.fluxcd.io/v1
+kind: Kustomization
+metadata:
+  name: asynchypotheek
+  namespace: flux-system
+spec:
+  interval: 10m0s
+  dependsOn:
+    - name: infrastructure
+  sourceRef:
+    kind: GitRepository
+    name: asynchypotheek
+  path: ./deploy/production
+  prune: true
+  wait: true
+  timeout: 5m0s
+  # Tags stay "latest" until the first vX.Y.Z release; image automation then pins them.
+  images:
+    - name: ghcr.io/pmdevers/async-hypotheek
+      newName: ghcr.io/pmdevers/async-hypotheek # {"$imagepolicy": "flux-system:asynchypotheek:name"}
+      newTag: latest # {"$imagepolicy": "flux-system:asynchypotheek:tag"}
+    - name: ghcr.io/pmdevers/async-hypotheek-acceptant
+      newName: ghcr.io/pmdevers/async-hypotheek-acceptant # {"$imagepolicy": "flux-system:asynchypotheek-acceptant:name"}
+      newTag: latest # {"$imagepolicy": "flux-system:asynchypotheek-acceptant:tag"}
+    - name: ghcr.io/pmdevers/async-hypotheek-adviseur
+      newName: ghcr.io/pmdevers/async-hypotheek-adviseur # {"$imagepolicy": "flux-system:asynchypotheek-adviseur:name"}
+      newTag: latest # {"$imagepolicy": "flux-system:asynchypotheek-adviseur:tag"}
+    - name: ghcr.io/pmdevers/async-hypotheek-klant
+      newName: ghcr.io/pmdevers/async-hypotheek-klant # {"$imagepolicy": "flux-system:asynchypotheek-klant:name"}
+      newTag: latest # {"$imagepolicy": "flux-system:asynchypotheek-klant:tag"}
+    - name: ghcr.io/pmdevers/async-hypotheek-security
+      newName: ghcr.io/pmdevers/async-hypotheek-security # {"$imagepolicy": "flux-system:asynchypotheek-security:name"}
+      newTag: latest # {"$imagepolicy": "flux-system:asynchypotheek-security:tag"}
+    - name: ghcr.io/pmdevers/async-hypotheek-financiele-positie
+      newName: ghcr.io/pmdevers/async-hypotheek-financiele-positie # {"$imagepolicy": "flux-system:asynchypotheek-financiele-positie:name"}
+      newTag: latest # {"$imagepolicy": "flux-system:asynchypotheek-financiele-positie:tag"}
