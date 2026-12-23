@@ -18,19 +18,19 @@ spec:
   images:
     - name: ghcr.io/pmdevers/async-hypotheek
       newName: ghcr.io/pmdevers/async-hypotheek # {"$imagepolicy": "flux-system:asynchypotheek:name"}
-      newTag: latest # {"$imagepolicy": "flux-system:asynchypotheek:tag"}
+      newTag: 0.0.1 # {"$imagepolicy": "flux-system:asynchypotheek:tag"}
     - name: ghcr.io/pmdevers/async-hypotheek-acceptant
       newName: ghcr.io/pmdevers/async-hypotheek-acceptant # {"$imagepolicy": "flux-system:asynchypotheek-acceptant:name"}
       newTag: 0.0.1 # {"$imagepolicy": "flux-system:asynchypotheek-acceptant:tag"}
     - name: ghcr.io/pmdevers/async-hypotheek-adviseur
       newName: ghcr.io/pmdevers/async-hypotheek-adviseur # {"$imagepolicy": "flux-system:asynchypotheek-adviseur:name"}
-      newTag: latest # {"$imagepolicy": "flux-system:asynchypotheek-adviseur:tag"}
+      newTag: 0.0.1 # {"$imagepolicy": "flux-system:asynchypotheek-adviseur:tag"}
     - name: ghcr.io/pmdevers/async-hypotheek-klant
       newName: ghcr.io/pmdevers/async-hypotheek-klant # {"$imagepolicy": "flux-system:asynchypotheek-klant:name"}
-      newTag: latest # {"$imagepolicy": "flux-system:asynchypotheek-klant:tag"}
+      newTag: 0.0.1 # {"$imagepolicy": "flux-system:asynchypotheek-klant:tag"}
     - name: ghcr.io/pmdevers/async-hypotheek-security
       newName: ghcr.io/pmdevers/async-hypotheek-security # {"$imagepolicy": "flux-system:asynchypotheek-security:name"}
-      newTag: latest # {"$imagepolicy": "flux-system:asynchypotheek-security:tag"}
+      newTag: 0.0.1 # {"$imagepolicy": "flux-system:asynchypotheek-security:tag"}
     - name: ghcr.io/pmdevers/async-hypotheek-financiele-positie
       newName: ghcr.io/pmdevers/async-hypotheek-financiele-positie # {"$imagepolicy": "flux-system:asynchypotheek-financiele-positie:name"}
-      newTag: latest # {"$imagepolicy": "flux-system:asynchypotheek-financiele-positie:tag"}
+      newTag: 0.0.1 # {"$imagepolicy": "flux-system:asynchypotheek-financiele-positie:tag"}
