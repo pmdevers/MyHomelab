@@ -688,54 +688,6 @@
           "store_path": "/nix/store/jyy65mgwxrlhlp5gb6gi15h4skzxvclq-talosctl-1.12.3"
         }
       }
-    },
-    "vault@1.15.4": {
-      "last_modified": "2024-01-27T14:55:31Z",
-      "resolved": "github:NixOS/nixpkgs/160b762eda6d139ac10ae081f8f78d640dd523eb#vault",
-      "source": "devbox-search",
-      "version": "1.15.4",
-      "systems": {
-        "aarch64-darwin": {
-          "outputs": [
-            {
-              "name": "out",
-              "path": "/nix/store/srig5h1nxb0yc6pkaxx7b5fnxaqjdndd-vault-1.15.4",
-              "default": true
-            }
-          ],
-          "store_path": "/nix/store/srig5h1nxb0yc6pkaxx7b5fnxaqjdndd-vault-1.15.4"
-        },
-        "aarch64-linux": {
-          "outputs": [
-            {
-              "name": "out",
-              "path": "/nix/store/75z8hvs1xy8d2qrldrav162ippdvbbrp-vault-1.15.4",
-              "default": true
-            }
-          ],
-          "store_path": "/nix/store/75z8hvs1xy8d2qrldrav162ippdvbbrp-vault-1.15.4"
-        },
-        "x86_64-darwin": {
-          "outputs": [
-            {
-              "name": "out",
-              "path": "/nix/store/02vm2ba7yl7dks460bxjnp8fid9q24sj-vault-1.15.4",
-              "default": true
-            }
-          ],
-          "store_path": "/nix/store/02vm2ba7yl7dks460bxjnp8fid9q24sj-vault-1.15.4"
-        },
-        "x86_64-linux": {
-          "outputs": [
-            {
-              "name": "out",
-              "path": "/nix/store/rvajj9srk3f36rdhxg919yyd609jnh4h-vault-1.15.4",
-              "default": true
-            }
-          ],
-          "store_path": "/nix/store/rvajj9srk3f36rdhxg919yyd609jnh4h-vault-1.15.4"
-        }
-      }
     }
   }
 }
