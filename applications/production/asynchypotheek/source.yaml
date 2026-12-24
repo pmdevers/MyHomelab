@@ -21,7 +21,7 @@ spec:
       newTag: 0.0.1 # {"$imagepolicy": "flux-system:asynchypotheek:tag"}
     - name: ghcr.io/pmdevers/async-hypotheek-acceptant
       newName: ghcr.io/pmdevers/async-hypotheek-acceptant # {"$imagepolicy": "flux-system:asynchypotheek-acceptant:name"}
-      newTag: 0.0.1 # {"$imagepolicy": "flux-system:asynchypotheek-acceptant:tag"}
+      newTag: 0.0.2 # {"$imagepolicy": "flux-system:asynchypotheek-acceptant:tag"}
     - name: ghcr.io/pmdevers/async-hypotheek-adviseur
       newName: ghcr.io/pmdevers/async-hypotheek-adviseur # {"$imagepolicy": "flux-system:asynchypotheek-adviseur:name"}
       newTag: 0.0.1 # {"$imagepolicy": "flux-system:asynchypotheek-adviseur:tag"}
