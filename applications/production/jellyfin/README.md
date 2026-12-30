@@ -23,7 +23,7 @@ See the [Jellyfin 12.0 upgrade notes](https://github.com/jellyfin/jellyfin/relea
 
 ## ROM storage
 
-Jellyfin mounts the NFS export `/volume1/media/roms` read-only at `/roms`.
+Jellyfin mounts the NFS export `/volume1/media/roms` read-write at `/roms`.
 
 Jellyfin library definitions are persisted in the `jellyfin_/root-restored`
 subpath of `nfs-config`.
