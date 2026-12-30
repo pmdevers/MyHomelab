@@ -3,6 +3,7 @@ kind: Kustomization
 resources:
 #- gitopsdemo
 - patrick-evers
+- asynchypotheek
 - weaxle78
 - kafka-adventure
 #- advisor-nest

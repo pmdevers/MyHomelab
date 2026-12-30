@@ -1,0 +1,90 @@
+# Stable releases only (vX.Y.Z tags produce X.Y.Z images).
+apiVersion: image.toolkit.fluxcd.io/v1
+kind: ImagePolicy
+metadata:
+  name: asynchypotheek
+  namespace: flux-system
+spec:
+  imageRepositoryRef:
+    name: asynchypotheek
+  filterTags:
+    pattern: '^(?P<semver>[0-9]+\.[0-9]+\.[0-9]+)$'
+    extract: '$semver'
+  policy:
+    semver:
+      range: '>=0.0.1'
+---
+apiVersion: image.toolkit.fluxcd.io/v1
+kind: ImagePolicy
+metadata:
+  name: asynchypotheek-acceptant
+  namespace: flux-system
+spec:
+  imageRepositoryRef:
+    name: asynchypotheek-acceptant
+  filterTags:
+    pattern: '^(?P<semver>[0-9]+\.[0-9]+\.[0-9]+)$'
+    extract: '$semver'
+  policy:
+    semver:
+      range: '>=0.0.1'
+---
+apiVersion: image.toolkit.fluxcd.io/v1
+kind: ImagePolicy
+metadata:
+  name: asynchypotheek-adviseur
+  namespace: flux-system
+spec:
+  imageRepositoryRef:
+    name: asynchypotheek-adviseur
+  filterTags:
+    pattern: '^(?P<semver>[0-9]+\.[0-9]+\.[0-9]+)$'
+    extract: '$semver'
+  policy:
+    semver:
+      range: '>=0.0.1'
+---
+apiVersion: image.toolkit.fluxcd.io/v1
+kind: ImagePolicy
+metadata:
+  name: asynchypotheek-klant
+  namespace: flux-system
+spec:
+  imageRepositoryRef:
+    name: asynchypotheek-klant
+  filterTags:
+    pattern: '^(?P<semver>[0-9]+\.[0-9]+\.[0-9]+)$'
+    extract: '$semver'
+  policy:
+    semver:
+      range: '>=0.0.1'
+---
+apiVersion: image.toolkit.fluxcd.io/v1
+kind: ImagePolicy
+metadata:
+  name: asynchypotheek-security
+  namespace: flux-system
+spec:
+  imageRepositoryRef:
+    name: asynchypotheek-security
+  filterTags:
+    pattern: '^(?P<semver>[0-9]+\.[0-9]+\.[0-9]+)$'
+    extract: '$semver'
+  policy:
+    semver:
+      range: '>=0.0.1'
+---
+apiVersion: image.toolkit.fluxcd.io/v1
+kind: ImagePolicy
+metadata:
+  name: asynchypotheek-financiele-positie
+  namespace: flux-system
+spec:
+  imageRepositoryRef:
+    name: asynchypotheek-financiele-positie
+  filterTags:
+    pattern: '^(?P<semver>[0-9]+\.[0-9]+\.[0-9]+)$'
+    extract: '$semver'
+  policy:
+    semver:
+      range: '>=0.0.1'

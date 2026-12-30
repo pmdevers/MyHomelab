@@ -13,8 +13,7 @@
     "omnictl@latest",
     "talosctl@latest",
     "kubelogin-oidc@latest",
-    "_1password@latest",
-    "vault@1.15.4"
+    "_1password@latest"
   ],
   "shell": {
     "init_hook": [

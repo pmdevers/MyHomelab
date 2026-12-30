@@ -11,3 +11,6 @@ resources:
   - oauth2-proxy.yaml
   - onepassword.yaml
   - rocm.yaml
+  - bitnami.yaml
+
+  - cloudnative-pg.yaml

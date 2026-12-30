@@ -1,0 +1,17 @@
+apiVersion: postgresql.cnpg.io/v1
+kind: Cluster
+metadata:
+  name: postgres
+  namespace: postgres
+spec:
+  instances: 1
+  storage:
+    size: 10Gi
+    storageClass: nfs-client
+  managed:
+    roles:
+      - name: async-hypotheek
+        ensure: present
+        login: true
+        passwordSecret:
+          name: async-hypotheek-credentials

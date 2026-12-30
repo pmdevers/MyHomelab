@@ -1,0 +1,53 @@
+apiVersion: image.toolkit.fluxcd.io/v1
+kind: ImageRepository
+metadata:
+  name: asynchypotheek
+  namespace: flux-system
+spec:
+  image: ghcr.io/pmdevers/async-hypotheek
+  interval: 5m
+---
+apiVersion: image.toolkit.fluxcd.io/v1
+kind: ImageRepository
+metadata:
+  name: asynchypotheek-acceptant
+  namespace: flux-system
+spec:
+  image: ghcr.io/pmdevers/async-hypotheek-acceptant
+  interval: 5m
+---
+apiVersion: image.toolkit.fluxcd.io/v1
+kind: ImageRepository
+metadata:
+  name: asynchypotheek-adviseur
+  namespace: flux-system
+spec:
+  image: ghcr.io/pmdevers/async-hypotheek-adviseur
+  interval: 5m
+---
+apiVersion: image.toolkit.fluxcd.io/v1
+kind: ImageRepository
+metadata:
+  name: asynchypotheek-klant
+  namespace: flux-system
+spec:
+  image: ghcr.io/pmdevers/async-hypotheek-klant
+  interval: 5m
+---
+apiVersion: image.toolkit.fluxcd.io/v1
+kind: ImageRepository
+metadata:
+  name: asynchypotheek-security
+  namespace: flux-system
+spec:
+  image: ghcr.io/pmdevers/async-hypotheek-security
+  interval: 5m
+---
+apiVersion: image.toolkit.fluxcd.io/v1
+kind: ImageRepository
+metadata:
+  name: asynchypotheek-financiele-positie
+  namespace: flux-system
+spec:
+  image: ghcr.io/pmdevers/async-hypotheek-financiele-positie
+  interval: 5m

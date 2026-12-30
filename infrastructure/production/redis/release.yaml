@@ -1,0 +1,37 @@
+apiVersion: helm.toolkit.fluxcd.io/v2
+kind: HelmRelease
+metadata:
+  name: redis
+  namespace: redis
+spec:
+  interval: 5m
+  releaseName: redis
+  dependsOn:
+    - name: external-secrets
+      namespace: flux-system
+    - name: nfs-provisioner
+      namespace: nfs-provisioner
+  chart:
+    spec:
+      chart: redis
+      sourceRef:
+        kind: HelmRepository
+        name: bitnami
+        namespace: flux-system
+      version: "22.0.7"
+  install:
+    remediation:
+      retries: 3
+  values:
+    global:
+      security:
+        allowInsecureImages: true
+    image:
+      repository: bitnamilegacy/redis
+    architecture: standalone
+    auth:
+      existingSecret: redis-auth
+      existingSecretPasswordKey: redis-password
+    master:
+      persistence:
+        size: 5Gi
