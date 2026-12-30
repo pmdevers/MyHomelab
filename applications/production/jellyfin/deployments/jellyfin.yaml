@@ -66,6 +66,9 @@ spec:
           mountPath: /music
         - name: collections
           mountPath: /collections
+        - name: roms
+          mountPath: /roms
+          readOnly: true
         - name: dri
           mountPath: /dev/dri
       volumes:
@@ -88,6 +91,10 @@ spec:
       - name: collections
         persistentVolumeClaim:
           claimName: nfs-collections
+      - name: roms
+        persistentVolumeClaim:
+          claimName: nfs-roms
+          readOnly: true
       - name: dri
         hostPath:
           path: /dev/dri

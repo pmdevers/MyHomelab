@@ -167,3 +167,38 @@ spec:
   resources:
     requests:
       storage: 1Ti
+---
+apiVersion: v1
+kind: PersistentVolume
+metadata:
+  name: nfs-roms
+spec:
+  capacity:
+    storage: 1Ti
+  accessModes:
+    - ReadOnlyMany
+  nfs:
+    server: 172.20.10.2
+    path: /volume1/media/roms
+    readOnly: true
+  mountOptions:
+    - nfsvers=4.1
+    - hard
+    - nolock
+    - async
+    - noacl
+    - nocto
+---
+apiVersion: v1
+kind: PersistentVolumeClaim
+metadata:
+  name: nfs-roms
+  namespace: jellyfin
+spec:
+  accessModes:
+    - ReadOnlyMany
+  storageClassName: ""
+  volumeName: nfs-roms
+  resources:
+    requests:
+      storage: 1Ti

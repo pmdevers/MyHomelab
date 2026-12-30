@@ -20,3 +20,7 @@ Recyclarr sync. Restart Recyclarr after rotating its API key because the key is
 provided through an environment variable.
 
 See the [Jellyfin 12.0 upgrade notes](https://github.com/jellyfin/jellyfin/releases/tag/v12.0).
+
+## ROM storage
+
+Jellyfin mounts the NFS export `/volume1/media/roms` read-only at `/roms`.
