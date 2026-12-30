@@ -5,6 +5,8 @@ metadata:
   namespace: jellyfin
 spec:
   replicas: 1
+  strategy:
+    type: Recreate
   selector:
     matchLabels:
       app: recyclarr
@@ -16,10 +18,15 @@ spec:
     spec:
       containers:
       - name: recyclarr
-        image: ghcr.io/recyclarr/recyclarr:7.1
+        image: ghcr.io/recyclarr/recyclarr:9.3.0
         env:
         - name: TZ
           value: "Europe/Amsterdam"
+        - name: RECYCLARR_API_KEY
+          valueFrom:
+            secretKeyRef:
+              name: recyclarr-api-key
+              key: api-key
         volumeMounts:
         - name: config
           mountPath: /config
