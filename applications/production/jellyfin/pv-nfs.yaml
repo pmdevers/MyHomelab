@@ -202,3 +202,38 @@ spec:
   resources:
     requests:
       storage: 1Ti
+---
+apiVersion: v1
+kind: PersistentVolume
+metadata:
+  name: nfs-intros
+spec:
+  capacity:
+    storage: 1Ti
+  accessModes:
+    - ReadWriteMany
+  persistentVolumeReclaimPolicy: Retain
+  nfs:
+    server: 172.20.10.2
+    path: /volume1/media/intros
+  mountOptions:
+    - nfsvers=4.1
+    - hard
+    - nolock
+    - async
+    - noacl
+    - nocto
+---
+apiVersion: v1
+kind: PersistentVolumeClaim
+metadata:
+  name: nfs-intros
+  namespace: jellyfin
+spec:
+  accessModes:
+    - ReadWriteMany
+  storageClassName: ""
+  volumeName: nfs-intros
+  resources:
+    requests:
+      storage: 1Ti

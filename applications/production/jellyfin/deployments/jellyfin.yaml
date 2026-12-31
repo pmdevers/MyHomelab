@@ -71,6 +71,8 @@ spec:
           mountPath: /collections
         - name: roms
           mountPath: /roms
+        - name: intros
+          mountPath: /intros
         - name: dri
           mountPath: /dev/dri
       volumes:
@@ -96,6 +98,9 @@ spec:
       - name: roms
         persistentVolumeClaim:
           claimName: nfs-roms-rw
+      - name: intros
+        persistentVolumeClaim:
+          claimName: nfs-intros
       - name: dri
         hostPath:
           path: /dev/dri

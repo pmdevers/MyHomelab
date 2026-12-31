@@ -21,9 +21,10 @@ provided through an environment variable.
 
 See the [Jellyfin 12.0 upgrade notes](https://github.com/jellyfin/jellyfin/releases/tag/v12.0).
 
-## ROM storage
+## ROM and intro storage
 
 Jellyfin mounts the NFS export `/volume1/media/roms` read-write at `/roms`.
+It also mounts `/volume1/media/intros` read-write at `/intros`.
 
 Jellyfin library definitions are persisted in the `jellyfin_/root-restored`
 subpath of `nfs-config`.
